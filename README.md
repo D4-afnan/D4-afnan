@@ -8,6 +8,7 @@
 
   <img src="https://img.shields.io/badge/📍_Islamabad,_Pakistan-0d1117?style=for-the-badge" alt="Islamabad, Pakistan" />
   <img src="https://img.shields.io/badge/🏢_D4_Interactive-0d1117?style=for-the-badge" alt="D4 Interactive" />
+  <a href="https://www.linkedin.com/in/afnan-mehmood" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
   <img src="https://komarev.com/ghpvc/?username=D4-afnan&label=Profile%20views&color=ff00aa&style=for-the-badge" alt="Profile views" />
 </div>
 
@@ -89,7 +90,7 @@ flowchart LR
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=D4-afnan&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=D4-afnan&show_icons=true&theme=radical&hide_border=true" alt="GitHub stats" />
   <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=D4-afnan&layout=compact&langs_count=8&theme=radical&hide_border=true" alt="Top languages" />
 </p>
 
