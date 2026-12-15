@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="350" viewBox="0 0 820 350" role="img" aria-label="Mobile performance budget: FCP, LCP, TBT, CLS and Speed Index targets, all inside Google's good range">
+  <defs>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#39d353"/><stop offset="1" stop-color="#0e4429"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .h { fill: #e6edf3; font-size: 20px; font-weight: 700; }
+    .s { fill: #8b949e; font-size: 13px; }
+    .bar { transform-box: fill-box; transform-origin: left; transform: scaleX(0);
+           animation: grow 1.2s cubic-bezier(.22,1,.36,1) forwards; }
+    .fade { opacity: 0; animation: show .6s ease forwards; }
+    .frame { animation: glow 4s ease-in-out infinite; }
+    @keyframes grow { to { transform: scaleX(1); } }
+    @keyframes show { to { opacity: 1; } }
+    @keyframes glow { 50% { stroke-opacity: .35; } }
+    @media (prefers-reduced-motion: reduce) {
+      .bar { animation: none; transform: none; }
+      .fade { opacity: 1; animation: none; }
+      .frame { animation: none; }
+    }
+  </style>
+  <rect x="2" y="2" width="816" height="346" rx="14" fill="#0d1117"/>
+  <rect class="frame" x="2" y="2" width="816" height="346" rx="14" fill="none" stroke="url(#edge)" stroke-width="2"/>
+  <text class="h" x="410" y="42" text-anchor="middle">📱 Mobile budget vs. Lighthouse thresholds</text>
+  <text class="s" x="410" y="64" text-anchor="middle">The targets every page I ship has to hit</text>
+  
+  <text x="48" y="106" fill="#39d353" font-size="15" font-weight="800">FCP</text>
+  <text class="s" x="96" y="106">First Contentful Paint</text>
+  <rect x="330" y="91" width="142.5" height="18" rx="4" fill="#39d353" fill-opacity=".12"/>
+  <rect x="472.5" y="91" width="95.0" height="18" fill="#d29922" fill-opacity=".12"/>
+  <rect x="567.5" y="91" width="142.5" height="18" rx="4" fill="#f85149" fill-opacity=".12"/>
+  <rect class="bar" x="330" y="95" width="87.1" height="10" rx="5" fill="#39d353" style="animation-delay:0.20s"/>
+  <text class="fade" x="728" y="105" fill="#39d353" font-size="14" font-weight="700" style="animation-delay:1.00s">1.1 s</text>
+  <text x="48" y="152" fill="#39d353" font-size="15" font-weight="800">LCP</text>
+  <text class="s" x="96" y="152">Largest Contentful Paint</text>
+  <rect x="330" y="137" width="148.4" height="18" rx="4" fill="#39d353" fill-opacity=".12"/>
+  <rect x="478.4" y="137" width="89.1" height="18" fill="#d29922" fill-opacity=".12"/>
+  <rect x="567.5" y="137" width="142.5" height="18" rx="4" fill="#f85149" fill-opacity=".12"/>
+  <rect class="bar" x="330" y="141" width="106.9" height="10" rx="5" fill="#39d353" style="animation-delay:0.35s"/>
+  <text class="fade" x="728" y="151" fill="#39d353" font-size="14" font-weight="700" style="animation-delay:1.15s">1.8 s</text>
+  <text x="48" y="198" fill="#39d353" font-size="15" font-weight="800">TBT</text>
+  <text class="s" x="96" y="198">Total Blocking Time</text>
+  <rect x="330" y="183" width="79.2" height="18" rx="4" fill="#39d353" fill-opacity=".12"/>
+  <rect x="409.2" y="183" width="158.3" height="18" fill="#d29922" fill-opacity=".12"/>
+  <rect x="567.5" y="183" width="142.5" height="18" rx="4" fill="#f85149" fill-opacity=".12"/>
+  <rect class="bar" x="330" y="187" width="47.5" height="10" rx="5" fill="#39d353" style="animation-delay:0.50s"/>
+  <text class="fade" x="728" y="197" fill="#39d353" font-size="14" font-weight="700" style="animation-delay:1.30s">120 ms</text>
+  <text x="48" y="244" fill="#39d353" font-size="15" font-weight="800">CLS</text>
+  <text class="s" x="96" y="244">Cumulative Layout Shift</text>
+  <rect x="330" y="229" width="95.0" height="18" rx="4" fill="#39d353" fill-opacity=".12"/>
+  <rect x="425.0" y="229" width="142.5" height="18" fill="#d29922" fill-opacity=".12"/>
+  <rect x="567.5" y="229" width="142.5" height="18" rx="4" fill="#f85149" fill-opacity=".12"/>
+  <rect class="bar" x="330" y="233" width="19.0" height="10" rx="5" fill="#39d353" style="animation-delay:0.65s"/>
+  <text class="fade" x="728" y="243" fill="#39d353" font-size="14" font-weight="700" style="animation-delay:1.45s">0.02</text>
+  <text x="48" y="290" fill="#39d353" font-size="15" font-weight="800">SI</text>
+  <text class="s" x="96" y="290">Speed Index</text>
+  <rect x="330" y="275" width="139.2" height="18" rx="4" fill="#39d353" fill-opacity=".12"/>
+  <rect x="469.2" y="275" width="98.3" height="18" fill="#d29922" fill-opacity=".12"/>
+  <rect x="567.5" y="275" width="142.5" height="18" rx="4" fill="#f85149" fill-opacity=".12"/>
+  <rect class="bar" x="330" y="279" width="98.3" height="10" rx="5" fill="#39d353" style="animation-delay:0.80s"/>
+  <text class="fade" x="728" y="289" fill="#39d353" font-size="14" font-weight="700" style="animation-delay:1.60s">2.4 s</text>
+  <g transform="translate(330 328)">
+    <rect width="12" height="12" rx="3" fill="#39d353"/><text class="s" x="18" y="11">good</text>
+    <rect x="80" width="12" height="12" rx="3" fill="#d29922"/><text class="s" x="98" y="11">needs improvement</text>
+    <rect x="240" width="12" height="12" rx="3" fill="#f85149"/><text class="s" x="258" y="11">poor</text>
+  </g>
+</svg>
