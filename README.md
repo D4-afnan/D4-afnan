@@ -1,18 +1,26 @@
 <!-- ░░ HEADER ░░ -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ff00aa,50:a21caf,100:7c3aed&height=220&section=header&text=Afnan&fontSize=80&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Frontend%20Engineer%20%C2%B7%20Next.js%20%C2%B7%20Fast%20pages&descSize=20&descAlignY=58" alt="Afnan — Frontend Engineer" />
+<img width="100%" src="./assets/header.svg" alt="Afnan, Frontend Engineer" />
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=30&duration=3500&pause=800&color=FF00AA&center=true&vCenter=true&width=700&lines=Hey!+Afnan+here+👋;Frontend+Engineer+@+ContentStudio;Next.js+%7C+React+%7C+TypeScript;SEO+%26+Core+Web+Vitals+obsessed;Ship+fast.+Pixel-perfect.+Fast+pages." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=30&duration=3500&pause=800&color=39D353&center=true&vCenter=true&width=700&lines=Hey!+Afnan+here+👋;Frontend+Engineer+@+ContentStudio;Next.js+%7C+React+%7C+TypeScript;SEO+%26+Core+Web+Vitals+obsessed;Ship+fast.+Pixel-perfect.+Fast+pages." alt="Typing SVG" />
 
   <br />
 
-  <img src="https://img.shields.io/badge/📍_Islamabad,_Pakistan-0d1117?style=for-the-badge" alt="Islamabad, Pakistan" />
-  <img src="https://img.shields.io/badge/🏢_D4_Interactive-0d1117?style=for-the-badge" alt="D4 Interactive" />
+  <img src="https://img.shields.io/badge/📍_Islamabad,_Pakistan-0d1117?style=for-the-badge&labelColor=0d1117&color=0e4429" alt="Islamabad, Pakistan" />
+  <img src="https://img.shields.io/badge/🏢_D4_Interactive-0d1117?style=for-the-badge&labelColor=0d1117&color=0e4429" alt="D4 Interactive" />
   <a href="https://www.linkedin.com/in/afnan-mehmood" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
-  <img src="https://komarev.com/ghpvc/?username=D4-afnan&label=Profile%20views&color=ff00aa&style=for-the-badge" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=D4-afnan&label=Profile%20views&color=26a641&style=for-the-badge" alt="Profile views" />
 </div>
 
 <br />
+
+## 🐍 Watch my contributions get eaten
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/D4-afnan/D4-afnan/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/D4-afnan/D4-afnan/output/snake.svg" />
+  <img width="100%" alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/D4-afnan/D4-afnan/output/snake.svg" />
+</picture>
 
 <!-- ░░ TERMINAL ░░ -->
 <p align="center">
@@ -65,6 +73,8 @@ flowchart LR
     D --> E[⚡ Lighthouse / CWV]
     E -->|needs work| C
     E -->|all green| F[🚀 Ship on Vercel]
+    classDef ship fill:#26a641,stroke:#39d353,color:#ffffff
+    class F ship
 ```
 
 </details>
@@ -90,21 +100,13 @@ flowchart LR
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=D4-afnan&show_icons=true&theme=radical&hide_border=true" alt="GitHub stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=D4-afnan&layout=compact&langs_count=8&theme=radical&hide_border=true" alt="Top languages" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=D4-afnan&show_icons=true&title_color=39d353&icon_color=26a641&text_color=c9d1d9&bg_color=0d1117&hide_border=true" alt="GitHub stats" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=D4-afnan&layout=compact&langs_count=8&title_color=39d353&icon_color=26a641&text_color=c9d1d9&bg_color=0d1117&hide_border=true" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=D4-afnan&theme=radical&hide_border=true" alt="Contribution streak" />
+  <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=D4-afnan&background=0D1117&border=30363D&ring=39D353&fire=26A641&currStreakNum=FFFFFF&currStreakLabel=39D353&sideNums=FFFFFF&sideLabels=8B949E&dates=8B949E&stroke=30363D&hide_border=true" alt="Contribution streak" />
 </p>
 
-## 🐍 Watch my contributions get eaten
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/D4-afnan/D4-afnan/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/D4-afnan/D4-afnan/output/snake.svg" />
-  <img width="100%" alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/D4-afnan/D4-afnan/output/snake.svg" />
-</picture>
-
 <!-- ░░ FOOTER ░░ -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:a21caf,100:ff00aa&height=120&section=footer" alt="" />
+<img width="100%" src="./assets/footer.svg" alt="Thanks for stopping by" />
