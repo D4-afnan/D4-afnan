@@ -45,14 +45,10 @@ I'm a **frontend developer** at **D4 Interactive**, building the marketing websi
   <img width="90%" src="./assets/web-vitals.svg" alt="Core Web Vitals targets: LCP 2.5s, INP 200ms, CLS 0.1" />
 </p>
 
-## ⚡ Performance, measured daily
-
-Real Lighthouse runs against [contentstudio.io](https://contentstudio.io), the site I build, re-run every morning by a GitHub Action in this repo.
+## ⚡ Performance budget
 
 <p align="center">
-  <img width="90%" src="https://raw.githubusercontent.com/D4-afnan/D4-afnan/perf/perf-scores.svg" alt="Lighthouse scores for contentstudio.io, mobile and desktop" />
-  <img width="90%" src="https://raw.githubusercontent.com/D4-afnan/D4-afnan/perf/perf-metrics.svg" alt="Mobile lab metrics for contentstudio.io against Lighthouse thresholds" />
-  <img width="90%" src="https://raw.githubusercontent.com/D4-afnan/D4-afnan/perf/perf-history.svg" alt="Lighthouse performance score over time" />
+  <img width="90%" src="./assets/lighthouse-budget.svg" alt="Lighthouse budget: 90+ performance on mobile, 95+ on everything else" />
 </p>
 
 ## 💬 Talk to me about
