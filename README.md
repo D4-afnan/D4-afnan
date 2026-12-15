@@ -8,8 +8,7 @@
 
   <img src="https://img.shields.io/badge/📍_Islamabad,_Pakistan-0d1117?style=for-the-badge&labelColor=0d1117&color=0e4429" alt="Islamabad, Pakistan" />
   <img src="https://img.shields.io/badge/🏢_D4_Interactive-0d1117?style=for-the-badge&labelColor=0d1117&color=0e4429" alt="D4 Interactive" />
-  <a href="https://www.linkedin.com/in/afnan-mehmood" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
-  <img src="https://komarev.com/ghpvc/?username=D4-afnan&label=Profile%20views&color=26a641&style=for-the-badge" alt="Profile views" />
+  <a href="https://www.linkedin.com/in/afnan-mehmood" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" height="28" alt="LinkedIn" /></a>
 </div>
 
 <br />
@@ -36,7 +35,17 @@ I'm a **frontend developer** at **D4 Interactive**, building the marketing websi
   <img width="90%" src="./assets/web-vitals.svg" alt="Core Web Vitals targets: LCP 2.5s, INP 200ms, CLS 0.1" />
 </p>
 
-## ⚡ Talk to me about
+## ⚡ Performance, measured daily
+
+Real Lighthouse runs against [contentstudio.io](https://contentstudio.io), the site I build, re-run every morning by a GitHub Action in this repo.
+
+<p align="center">
+  <img width="90%" src="https://raw.githubusercontent.com/D4-afnan/D4-afnan/perf/perf-scores.svg" alt="Lighthouse scores for contentstudio.io, mobile and desktop" />
+  <img width="90%" src="https://raw.githubusercontent.com/D4-afnan/D4-afnan/perf/perf-metrics.svg" alt="Mobile lab metrics for contentstudio.io against Lighthouse thresholds" />
+  <img width="90%" src="https://raw.githubusercontent.com/D4-afnan/D4-afnan/perf/perf-history.svg" alt="Lighthouse performance score over time" />
+</p>
+
+## 💬 Talk to me about
 
 <table>
   <tr>
@@ -61,21 +70,13 @@ I'm a **frontend developer** at **D4 Interactive**, building the marketing websi
   </tr>
 </table>
 
-<details>
-<summary><b>🧠 How I ship a page (click to expand)</b></summary>
+<details open>
+<summary><b>🧠 How I ship a page</b></summary>
 <br />
 
-```mermaid
-flowchart LR
-    A[🎨 Figma design] --> B[📝 Copy in constants]
-    B --> C[⚛️ Next.js page]
-    C --> D[🔍 SEO + JSON-LD]
-    D --> E[⚡ Lighthouse / CWV]
-    E -->|needs work| C
-    E -->|all green| F[🚀 Ship on Vercel]
-    classDef ship fill:#26a641,stroke:#39d353,color:#ffffff
-    class F ship
-```
+<p align="center">
+  <img width="90%" src="./assets/pipeline.svg" alt="How I ship a page: Figma design, copy and data, Next.js page, SEO and JSON-LD, Lighthouse, ship on Vercel" />
+</p>
 
 </details>
 
@@ -89,7 +90,7 @@ flowchart LR
 
 <br />
 
-<details>
+<details open>
 <summary><b>🧰 Everything else I work with</b></summary>
 <br />
 
