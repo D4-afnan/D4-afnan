@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="290" viewBox="0 0 820 290" role="img" aria-label="Core Web Vitals targets: LCP under 2.5 seconds, INP under 200 milliseconds, CLS under 0.1">
+  <defs>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff00aa"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0cce6b"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .h { fill: #e6edf3; font-size: 20px; font-weight: 700; }
+    .s { fill: #8b949e; font-size: 13px; }
+    .v { fill: #e6edf3; font-size: 24px; font-weight: 800; }
+    .k { fill: #ff4fc3; font-size: 15px; font-weight: 800; letter-spacing: 2px; }
+    .n { fill: #a5b4c3; font-size: 13px; }
+    .ok { fill: #0cce6b; font-size: 11px; font-weight: 800; letter-spacing: 1.5px; }
+    .track { fill: none; stroke: #21262d; stroke-width: 10; }
+    .arc { fill: none; stroke: url(#ring); stroke-width: 10; stroke-linecap: round;
+           stroke-dasharray: 314.16; stroke-dashoffset: 314.16;
+           animation: fill 1.6s cubic-bezier(.22,1,.36,1) forwards; }
+    .fade { opacity: 0; animation: show .6s ease forwards; }
+    .pulse { fill: none; stroke: #0cce6b; stroke-width: 2; opacity: 0; transform-box: fill-box; transform-origin: center;
+             animation: pulse 2.4s ease-out infinite; }
+    .frame { animation: glow 4s ease-in-out infinite; }
+    @keyframes fill { to { stroke-dashoffset: var(--to); } }
+    @keyframes show { to { opacity: 1; } }
+    @keyframes pulse { 0% { opacity: .6; transform: scale(1); } 100% { opacity: 0; transform: scale(1.35); } }
+    @keyframes glow { 50% { stroke-opacity: .35; } }
+    @media (prefers-reduced-motion: reduce) {
+      .arc { animation: none; stroke-dashoffset: var(--to); }
+      .fade { opacity: 1; animation: none; }
+      .pulse, .frame { animation: none; }
+    }
+  </style>
+
+  <rect x="2" y="2" width="816" height="286" rx="14" fill="#0d1117"/>
+  <rect class="frame" x="2" y="2" width="816" height="286" rx="14" fill="none" stroke="url(#edge)" stroke-width="2"/>
+  <text class="h" x="410" y="42" text-anchor="middle">Core Web Vitals: the bar every page has to clear</text>
+  <text class="s" x="410" y="64" text-anchor="middle">Google's "good" thresholds, measured on mobile</text>
+
+  <!-- LCP -->
+  <g transform="translate(150 158)">
+    <circle class="pulse" r="50" style="animation-delay:1.8s"/>
+    <circle class="track" r="50"/>
+    <circle class="arc" r="50" transform="rotate(-90)" style="--to:47;animation-delay:.2s"/>
+    <text class="v fade" y="9" text-anchor="middle" style="animation-delay:.9s">2.5s</text>
+    <text class="k fade" y="88" text-anchor="middle" style="animation-delay:1s">LCP</text>
+    <text class="n fade" y="108" text-anchor="middle" style="animation-delay:1.1s">Largest Contentful Paint</text>
+    <text class="ok fade" y="-22" text-anchor="middle" style="animation-delay:1.4s">≤ GOOD</text>
+  </g>
+
+  <!-- INP -->
+  <g transform="translate(410 158)">
+    <circle class="pulse" r="50" style="animation-delay:2.2s"/>
+    <circle class="track" r="50"/>
+    <circle class="arc" r="50" transform="rotate(-90)" style="--to:31;animation-delay:.5s"/>
+    <text class="v fade" y="9" text-anchor="middle" style="animation-delay:1.2s">200ms</text>
+    <text class="k fade" y="88" text-anchor="middle" style="animation-delay:1.3s">INP</text>
+    <text class="n fade" y="108" text-anchor="middle" style="animation-delay:1.4s">Interaction to Next Paint</text>
+    <text class="ok fade" y="-22" text-anchor="middle" style="animation-delay:1.7s">≤ GOOD</text>
+  </g>
+
+  <!-- CLS -->
+  <g transform="translate(670 158)">
+    <circle class="pulse" r="50" style="animation-delay:2.6s"/>
+    <circle class="track" r="50"/>
+    <circle class="arc" r="50" transform="rotate(-90)" style="--to:16;animation-delay:.8s"/>
+    <text class="v fade" y="9" text-anchor="middle" style="animation-delay:1.5s">0.1</text>
+    <text class="k fade" y="88" text-anchor="middle" style="animation-delay:1.6s">CLS</text>
+    <text class="n fade" y="108" text-anchor="middle" style="animation-delay:1.7s">Cumulative Layout Shift</text>
+    <text class="ok fade" y="-22" text-anchor="middle" style="animation-delay:2s">≤ GOOD</text>
+  </g>
+</svg>
