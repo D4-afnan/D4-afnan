@@ -48,7 +48,8 @@ I'm a **frontend developer** at **D4 Interactive**, building the marketing websi
 ## ⚡ Performance budget
 
 <p align="center">
-  <img width="90%" src="./assets/lighthouse-budget.svg" alt="Lighthouse budget: 90+ performance on mobile, 95+ on everything else" />
+  <img width="90%" src="./assets/lighthouse-budget.svg" alt="Lighthouse budget: target scores for mobile and desktop" />
+  <img width="90%" src="./assets/metrics-budget.svg" alt="Mobile performance budget: FCP, LCP, TBT, CLS and Speed Index targets, all in the green" />
 </p>
 
 ## 💬 Talk to me about
