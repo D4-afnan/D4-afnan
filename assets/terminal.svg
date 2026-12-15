@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="350" viewBox="0 0 820 350" role="img" aria-label="Terminal: Afnan, Frontend Engineer at D4 Interactive">
+  <defs>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff00aa"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; font-size: 16px; }
+    .p { fill: #ff4fc3; font-weight: 700; }
+    .c { fill: #e6edf3; }
+    .o { fill: #a5b4c3; }
+    .g { fill: #7ee787; }
+    .y { fill: #f2cc60; }
+    .ttl { fill: #8b949e; font-size: 13px; }
+    .line { opacity: 0; animation: show .01s forwards; }
+    .cover { fill: #0d1117; transform-box: fill-box; transform-origin: right; animation-name: type; animation-fill-mode: forwards; }
+    .cursor { fill: #ff4fc3; animation: blink 1s step-end infinite; }
+    .frame { animation: glow 4s ease-in-out infinite; }
+    @keyframes show { to { opacity: 1; } }
+    @keyframes type { to { transform: scaleX(0); } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes glow { 50% { stroke-opacity: .35; } }
+    @media (prefers-reduced-motion: reduce) {
+      .line { opacity: 1; animation: none; }
+      .cover { display: none; }
+      .cursor, .frame { animation: none; }
+    }
+  </style>
+
+  <rect x="2" y="2" width="816" height="346" rx="14" fill="#0d1117"/>
+  <rect class="frame" x="2" y="2" width="816" height="346" rx="14" fill="none" stroke="url(#edge)" stroke-width="2"/>
+  <circle cx="28" cy="24" r="6" fill="#ff5f56"/>
+  <circle cx="48" cy="24" r="6" fill="#ffbd2e"/>
+  <circle cx="68" cy="24" r="6" fill="#27c93f"/>
+  <text class="ttl" x="410" y="29" text-anchor="middle">afnan@d4: ~/contentstudio</text>
+  <line x1="2" y1="44" x2="818" y2="44" stroke="#21262d"/>
+
+  <!-- 1 -->
+  <g class="line" style="animation-delay:.3s">
+    <text x="24" y="80"><tspan class="p">afnan@d4 ~ $</tspan></text>
+    <text class="c" x="150" y="80">whoami</text>
+    <rect class="cover" x="148" y="62" width="62" height="24" style="animation-delay:.3s;animation-duration:.5s;animation-timing-function:steps(6)"/>
+  </g>
+  <g class="line" style="animation-delay:1s">
+    <text x="24" y="110"><tspan class="g">→</tspan><tspan class="c"> Afnan</tspan><tspan class="o"> · Frontend Engineer @ </tspan><tspan class="y">D4 Interactive</tspan></text>
+  </g>
+
+  <!-- 2 -->
+  <g class="line" style="animation-delay:1.5s">
+    <text x="24" y="146"><tspan class="p">afnan@d4 ~ $</tspan></text>
+    <text class="c" x="150" y="146">cat stack.txt</text>
+    <rect class="cover" x="148" y="128" width="130" height="24" style="animation-delay:1.5s;animation-duration:.8s;animation-timing-function:steps(13)"/>
+  </g>
+  <g class="line" style="animation-delay:2.4s">
+    <text x="24" y="176"><tspan class="g">→</tspan><tspan class="c"> Next.js · React · TypeScript · Tailwind CSS · Node.js</tspan></text>
+  </g>
+
+  <!-- 3 -->
+  <g class="line" style="animation-delay:2.9s">
+    <text x="24" y="212"><tspan class="p">afnan@d4 ~ $</tspan></text>
+    <text class="c" x="150" y="212">cat focus.txt</text>
+    <rect class="cover" x="148" y="194" width="130" height="24" style="animation-delay:2.9s;animation-duration:.8s;animation-timing-function:steps(13)"/>
+  </g>
+  <g class="line" style="animation-delay:3.8s">
+    <text x="24" y="242"><tspan class="g">→</tspan><tspan class="c"> SEO · Core Web Vitals · pixel-perfect UI · headless CMS</tspan></text>
+  </g>
+
+  <!-- 4 -->
+  <g class="line" style="animation-delay:4.3s">
+    <text x="24" y="278"><tspan class="p">afnan@d4 ~ $</tspan></text>
+    <text class="c" x="150" y="278">git log --oneline -1</text>
+    <rect class="cover" x="148" y="260" width="200" height="24" style="animation-delay:4.3s;animation-duration:1.1s;animation-timing-function:steps(20)"/>
+  </g>
+  <g class="line" style="animation-delay:5.5s">
+    <text x="24" y="308"><tspan class="y">7f3c9e1</tspan><tspan class="g"> feat:</tspan><tspan class="c"> ship fast pages, then keep them fast</tspan></text>
+  </g>
+
+  <!-- prompt + cursor -->
+  <g class="line" style="animation-delay:6s">
+    <text x="24" y="336"><tspan class="p">afnan@d4 ~ $</tspan></text>
+    <rect class="cursor" x="150" y="322" width="10" height="18"/>
+  </g>
+</svg>
