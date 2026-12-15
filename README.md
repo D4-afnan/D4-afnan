@@ -30,6 +30,16 @@ I'm a **frontend developer** at **D4 Interactive**, building the marketing websi
 
 🌱 Currently exploring high-performance Next.js architectures and AI-assisted development workflows.
 
+<details open>
+<summary><b>🧠 How I ship a page</b></summary>
+<br />
+
+<p align="center">
+  <img width="90%" src="./assets/pipeline.svg" alt="How I ship a page: Figma design, copy and data, Next.js page, SEO and JSON-LD, Lighthouse, ship on Vercel" />
+</p>
+
+</details>
+
 <!-- ░░ WEB VITALS ░░ -->
 <p align="center">
   <img width="90%" src="./assets/web-vitals.svg" alt="Core Web Vitals targets: LCP 2.5s, INP 200ms, CLS 0.1" />
@@ -69,16 +79,6 @@ Real Lighthouse runs against [contentstudio.io](https://contentstudio.io), the s
     </td>
   </tr>
 </table>
-
-<details open>
-<summary><b>🧠 How I ship a page</b></summary>
-<br />
-
-<p align="center">
-  <img width="90%" src="./assets/pipeline.svg" alt="How I ship a page: Figma design, copy and data, Next.js page, SEO and JSON-LD, Lighthouse, ship on Vercel" />
-</p>
-
-</details>
 
 ## 💻 Tech Stack
 
