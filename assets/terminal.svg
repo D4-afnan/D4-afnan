@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="350" viewBox="0 0 820 350" role="img" aria-label="Terminal: Afnan, Frontend Engineer at D4 Interactive">
   <defs>
     <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#ff00aa"/>
-      <stop offset="1" stop-color="#7c3aed"/>
+      <stop offset="0" stop-color="#39d353"/>
+      <stop offset="1" stop-color="#0e4429"/>
     </linearGradient>
   </defs>
   <style>
     text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; font-size: 16px; }
-    .p { fill: #ff4fc3; font-weight: 700; }
+    .p { fill: #39d353; font-weight: 700; }
     .c { fill: #e6edf3; }
     .o { fill: #a5b4c3; }
     .g { fill: #7ee787; }
@@ -15,7 +15,7 @@
     .ttl { fill: #8b949e; font-size: 13px; }
     .line { opacity: 0; animation: show .01s forwards; }
     .cover { fill: #0d1117; transform-box: fill-box; transform-origin: right; animation-name: type; animation-fill-mode: forwards; }
-    .cursor { fill: #ff4fc3; animation: blink 1s step-end infinite; }
+    .cursor { fill: #39d353; animation: blink 1s step-end infinite; }
     .frame { animation: glow 4s ease-in-out infinite; }
     @keyframes show { to { opacity: 1; } }
     @keyframes type { to { transform: scaleX(0); } }
