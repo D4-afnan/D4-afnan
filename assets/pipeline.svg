@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="240" viewBox="0 0 820 240" role="img" aria-label="How I ship a page: Figma design, copy and data, Next.js page, SEO and JSON-LD, Lighthouse check, then ship on Vercel; back to the page if Lighthouse needs work">
+  <defs>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#39d353"/><stop offset="1" stop-color="#0e4429"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#39d353" stop-opacity=".9"/><stop offset="1" stop-color="#39d353" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#30363d"/>
+    </marker>
+    <marker id="arrO" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#d29922"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .h { fill: #e6edf3; font-size: 18px; font-weight: 700; }
+    .e { font-size: 20px; }
+    .t { fill: #c9d1d9; font-size: 12px; font-weight: 600; }
+    .node { fill: #161b22; stroke: #30363d; stroke-width: 1.5; animation: hl 6s linear infinite; }
+    .packet { animation: travel 6s linear infinite; }
+    .frame { animation: glow 4s ease-in-out infinite; }
+    @keyframes hl { 0%, 12% { stroke: #39d353; fill: #0e4429; } 20%, 100% { stroke: #30363d; fill: #161b22; } }
+    @keyframes travel { 0% { transform: translateX(0); } 83.33%, 100% { transform: translateX(670px); } }
+    @keyframes glow { 50% { stroke-opacity: .35; } }
+    @media (prefers-reduced-motion: reduce) {
+      .node, .packet, .frame { animation: none; }
+      .packet { display: none; }
+    }
+  </style>
+
+  <rect x="2" y="2" width="816" height="236" rx="14" fill="#0d1117"/>
+  <rect class="frame" x="2" y="2" width="816" height="236" rx="14" fill="none" stroke="url(#edge)" stroke-width="2"/>
+  <text class="h" x="410" y="40" text-anchor="middle">From design to production</text>
+
+  <!-- arrows -->
+  <g stroke="#30363d" stroke-width="2" marker-end="url(#arr)">
+    <line x1="129" y1="120" x2="155" y2="120"/>
+    <line x1="263" y1="120" x2="289" y2="120"/>
+    <line x1="397" y1="120" x2="423" y2="120"/>
+    <line x1="531" y1="120" x2="557" y2="120"/>
+    <line x1="665" y1="120" x2="691" y2="120"/>
+  </g>
+  <text x="676" y="80" text-anchor="middle" fill="#39d353" font-size="11" font-weight="700">all green ✓</text>
+
+  <!-- needs-work loop: Lighthouse back to the page -->
+  <path id="loop" d="M611 150 C611 205, 343 205, 343 152" fill="none" stroke="#d29922" stroke-width="1.5" stroke-dasharray="5 5" marker-end="url(#arrO)"/>
+  <text x="477" y="214" text-anchor="middle" fill="#d29922" font-size="11" font-weight="700">needs work: fix and re-measure</text>
+  <circle r="4" fill="#d29922">
+    <animateMotion dur="3s" repeatCount="indefinite"><mpath href="#loop"/></animateMotion>
+  </circle>
+
+  <!-- packet travelling through the pipeline (drawn under the nodes) -->
+  <g class="packet">
+    <circle cx="75" cy="120" r="14" fill="url(#glow)"/>
+    <circle cx="75" cy="120" r="4" fill="#39d353"/>
+  </g>
+
+  <!-- nodes -->
+  <g>
+    <rect class="node" x="23" y="92" width="104" height="58" rx="10" style="animation-delay:0s"/>
+    <text class="e" x="75" y="117" text-anchor="middle">🎨</text>
+    <text class="t" x="75" y="138" text-anchor="middle">Figma design</text>
+  </g>
+  <g>
+    <rect class="node" x="157" y="92" width="104" height="58" rx="10" style="animation-delay:1s"/>
+    <text class="e" x="209" y="117" text-anchor="middle">📝</text>
+    <text class="t" x="209" y="138" text-anchor="middle">Copy &amp; data</text>
+  </g>
+  <g>
+    <rect class="node" x="291" y="92" width="104" height="58" rx="10" style="animation-delay:2s"/>
+    <text class="e" x="343" y="117" text-anchor="middle">⚛️</text>
+    <text class="t" x="343" y="138" text-anchor="middle">Next.js page</text>
+  </g>
+  <g>
+    <rect class="node" x="425" y="92" width="104" height="58" rx="10" style="animation-delay:3s"/>
+    <text class="e" x="477" y="117" text-anchor="middle">🔍</text>
+    <text class="t" x="477" y="138" text-anchor="middle">SEO + JSON-LD</text>
+  </g>
+  <g>
+    <rect class="node" x="559" y="92" width="104" height="58" rx="10" style="animation-delay:4s"/>
+    <text class="e" x="611" y="117" text-anchor="middle">⚡</text>
+    <text class="t" x="611" y="138" text-anchor="middle">Lighthouse</text>
+  </g>
+  <g>
+    <rect x="693" y="92" width="104" height="58" rx="10" fill="#26a641" stroke="#39d353" stroke-width="1.5"/>
+    <text class="e" x="745" y="117" text-anchor="middle">🚀</text>
+    <text x="745" y="138" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">Ship on Vercel</text>
+  </g>
+</svg>
