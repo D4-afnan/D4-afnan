@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="290" viewBox="0 0 820 290" role="img" aria-label="Core Web Vitals targets: LCP under 2.5 seconds, INP under 200 milliseconds, CLS under 0.1">
   <defs>
     <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#ff00aa"/>
-      <stop offset="1" stop-color="#7c3aed"/>
+      <stop offset="0" stop-color="#39d353"/>
+      <stop offset="1" stop-color="#0e4429"/>
     </linearGradient>
     <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0cce6b"/>
-      <stop offset="1" stop-color="#22d3ee"/>
+      <stop offset="0" stop-color="#26a641"/>
+      <stop offset="1" stop-color="#39d353"/>
     </linearGradient>
   </defs>
   <style>
@@ -14,15 +14,15 @@
     .h { fill: #e6edf3; font-size: 20px; font-weight: 700; }
     .s { fill: #8b949e; font-size: 13px; }
     .v { fill: #e6edf3; font-size: 24px; font-weight: 800; }
-    .k { fill: #ff4fc3; font-size: 15px; font-weight: 800; letter-spacing: 2px; }
+    .k { fill: #39d353; font-size: 15px; font-weight: 800; letter-spacing: 2px; }
     .n { fill: #a5b4c3; font-size: 13px; }
-    .ok { fill: #0cce6b; font-size: 11px; font-weight: 800; letter-spacing: 1.5px; }
+    .ok { fill: #39d353; font-size: 11px; font-weight: 800; letter-spacing: 1.5px; }
     .track { fill: none; stroke: #21262d; stroke-width: 10; }
     .arc { fill: none; stroke: url(#ring); stroke-width: 10; stroke-linecap: round;
            stroke-dasharray: 314.16; stroke-dashoffset: 314.16;
            animation: fill 1.6s cubic-bezier(.22,1,.36,1) forwards; }
     .fade { opacity: 0; animation: show .6s ease forwards; }
-    .pulse { fill: none; stroke: #0cce6b; stroke-width: 2; opacity: 0; transform-box: fill-box; transform-origin: center;
+    .pulse { fill: none; stroke: #39d353; stroke-width: 2; opacity: 0; transform-box: fill-box; transform-origin: center;
              animation: pulse 2.4s ease-out infinite; }
     .frame { animation: glow 4s ease-in-out infinite; }
     @keyframes fill { to { stroke-dashoffset: var(--to); } }
