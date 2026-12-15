@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="320" viewBox="0 0 820 320" role="img" aria-label="Lighthouse budget: 90+ performance on mobile, 95+ everywhere else">
+  <defs>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#39d353"/><stop offset="1" stop-color="#0e4429"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .h { fill: #e6edf3; font-size: 20px; font-weight: 700; }
+    .s { fill: #8b949e; font-size: 13px; }
+    .lbl { fill: #c9d1d9; font-size: 14px; font-weight: 600; }
+    .v { fill: #39d353; font-size: 19px; font-weight: 800; }
+    .arc { fill: none; stroke: #39d353; stroke-width: 7; stroke-linecap: round;
+           stroke-dasharray: 201.06; stroke-dashoffset: 201.06;
+           animation: arc 1.4s cubic-bezier(.22,1,.36,1) forwards; }
+    .pulse { fill: none; stroke: #39d353; stroke-width: 2; opacity: 0; transform-box: fill-box; transform-origin: center;
+             animation: pulse 2.6s ease-out infinite; }
+    .fade { opacity: 0; animation: show .6s ease forwards; }
+    .frame { animation: glow 4s ease-in-out infinite; }
+    @keyframes arc { to { stroke-dashoffset: var(--to); } }
+    @keyframes pulse { 0% { opacity: .5; transform: scale(1); } 100% { opacity: 0; transform: scale(1.4); } }
+    @keyframes show { to { opacity: 1; } }
+    @keyframes glow { 50% { stroke-opacity: .35; } }
+    @media (prefers-reduced-motion: reduce) {
+      .arc { animation: none; stroke-dashoffset: var(--to); }
+      .fade { opacity: 1; animation: none; }
+      .pulse, .frame { animation: none; }
+    }
+  </style>
+  <rect x="2" y="2" width="816" height="316" rx="14" fill="#0d1117"/>
+  <rect class="frame" x="2" y="2" width="816" height="316" rx="14" fill="none" stroke="url(#edge)" stroke-width="2"/>
+  <text class="h" x="410" y="42" text-anchor="middle">Lighthouse budget: the scores I build to</text>
+  <text class="s" x="410" y="64" text-anchor="middle">Every page I ship has to clear these before it goes live</text>
+  <text class="lbl" x="260" y="96" text-anchor="middle">Performance</text><text class="lbl" x="400" y="96" text-anchor="middle">Accessibility</text><text class="lbl" x="540" y="96" text-anchor="middle">Best Practices</text><text class="lbl" x="680" y="96" text-anchor="middle">SEO</text>
+  <text class="lbl" x="48" y="150">📱 Mobile</text>
+  <g transform="translate(260 145)">
+    <circle class="pulse" r="32" style="animation-delay:1.80s"/>
+    <circle r="32" fill="#39d353" fill-opacity=".1" stroke="#21262d" stroke-width="7"/>
+    <circle class="arc" r="32" transform="rotate(-90)" style="--to:20.11;animation-delay:0.20s"/>
+    <text class="v fade" y="8" text-anchor="middle" style="animation-delay:0.80s">90+</text>
+  </g>
+  <g transform="translate(400 145)">
+    <circle class="pulse" r="32" style="animation-delay:1.92s"/>
+    <circle r="32" fill="#39d353" fill-opacity=".1" stroke="#21262d" stroke-width="7"/>
+    <circle class="arc" r="32" transform="rotate(-90)" style="--to:10.05;animation-delay:0.32s"/>
+    <text class="v fade" y="8" text-anchor="middle" style="animation-delay:0.92s">95+</text>
+  </g>
+  <g transform="translate(540 145)">
+    <circle class="pulse" r="32" style="animation-delay:2.04s"/>
+    <circle r="32" fill="#39d353" fill-opacity=".1" stroke="#21262d" stroke-width="7"/>
+    <circle class="arc" r="32" transform="rotate(-90)" style="--to:10.05;animation-delay:0.44s"/>
+    <text class="v fade" y="8" text-anchor="middle" style="animation-delay:1.04s">95+</text>
+  </g>
+  <g transform="translate(680 145)">
+    <circle class="pulse" r="32" style="animation-delay:2.16s"/>
+    <circle r="32" fill="#39d353" fill-opacity=".1" stroke="#21262d" stroke-width="7"/>
+    <circle class="arc" r="32" transform="rotate(-90)" style="--to:10.05;animation-delay:0.56s"/>
+    <text class="v fade" y="8" text-anchor="middle" style="animation-delay:1.16s">95+</text>
+  </g>
+  <text class="lbl" x="48" y="245">🖥️ Desktop</text>
+  <g transform="translate(260 240)">
+    <circle class="pulse" r="32" style="animation-delay:2.10s"/>
+    <circle r="32" fill="#39d353" fill-opacity=".1" stroke="#21262d" stroke-width="7"/>
+    <circle class="arc" r="32" transform="rotate(-90)" style="--to:10.05;animation-delay:0.50s"/>
+    <text class="v fade" y="8" text-anchor="middle" style="animation-delay:1.10s">95+</text>
+  </g>
+  <g transform="translate(400 240)">
+    <circle class="pulse" r="32" style="animation-delay:2.22s"/>
+    <circle r="32" fill="#39d353" fill-opacity=".1" stroke="#21262d" stroke-width="7"/>
+    <circle class="arc" r="32" transform="rotate(-90)" style="--to:10.05;animation-delay:0.62s"/>
+    <text class="v fade" y="8" text-anchor="middle" style="animation-delay:1.22s">95+</text>
+  </g>
+  <g transform="translate(540 240)">
+    <circle class="pulse" r="32" style="animation-delay:2.34s"/>
+    <circle r="32" fill="#39d353" fill-opacity=".1" stroke="#21262d" stroke-width="7"/>
+    <circle class="arc" r="32" transform="rotate(-90)" style="--to:10.05;animation-delay:0.74s"/>
+    <text class="v fade" y="8" text-anchor="middle" style="animation-delay:1.34s">95+</text>
+  </g>
+  <g transform="translate(680 240)">
+    <circle class="pulse" r="32" style="animation-delay:2.46s"/>
+    <circle r="32" fill="#39d353" fill-opacity=".1" stroke="#21262d" stroke-width="7"/>
+    <circle class="arc" r="32" transform="rotate(-90)" style="--to:10.05;animation-delay:0.86s"/>
+    <text class="v fade" y="8" text-anchor="middle" style="animation-delay:1.46s">95+</text>
+  </g>
+  <text class="s" x="410" y="302" text-anchor="middle">Mobile is held to 90+ on performance · everything else to 95+</text>
+</svg>
