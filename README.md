@@ -97,10 +97,6 @@ flowchart LR
   <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=D4-afnan&theme=radical&hide_border=true" alt="Contribution streak" />
 </p>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=D4-afnan&theme=react-dark&bg_color=0d1117&color=ff00aa&line=a21caf&point=ffffff&area=true&hide_border=true" alt="Contribution activity graph" />
-</p>
-
 ## 🐍 Watch my contributions get eaten
 
 <picture>
@@ -108,12 +104,6 @@ flowchart LR
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/D4-afnan/D4-afnan/output/snake.svg" />
   <img width="100%" alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/D4-afnan/D4-afnan/output/snake.svg" />
 </picture>
-
-## 🏆 Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=D4-afnan&theme=radical&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub trophies" />
-</p>
 
 <!-- ░░ FOOTER ░░ -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:a21caf,100:ff00aa&height=120&section=footer" alt="" />
